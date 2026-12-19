@@ -1,5 +1,5 @@
-# Name: Your Name
-# Roll No: Your RollNo
+# Name: AYUSH RAJ
+# Roll No: RU-25-10352
 # Unit: 4
 # Question: 4.3 - NumPy Numerical Weather/Sales Matrix Analyzer
 import numpy as np
